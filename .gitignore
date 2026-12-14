@@ -1,0 +1,17 @@
+# Patient data and every derived file are not shared: keep only the empty folders
+data/*
+!data/.gitkeep
+results/*
+!results/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
